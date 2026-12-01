@@ -161,7 +161,6 @@ jupyter notebook
 
 **Ayush Kumar**
 
-B.Tech – Computer Science and Engineering
 
 ## ⭐ Conclusion
 
